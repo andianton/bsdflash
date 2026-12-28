@@ -1,6 +1,9 @@
 #!/usr/bin/env python3.12
 """BSDFlash: a simple image flasher for FreeBSD (PyQt6 / PySide6). Must run as root."""
 
+# Copyright (c) 2026, Andi-Mihai Anton
+# SPDX-License-Identifier: BSD-2-Clause
+
 import hashlib
 import os
 import re

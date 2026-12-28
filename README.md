@@ -32,3 +32,5 @@ sudo -E ./bsdflash.py
 - External USB hard drives also appear as `da*`.
 - Windows ISOs usually won't boot when written directly with `dd`.
 - Compressed images must be extracted first.
+
+![BSDFlash screenshot](preview.png)
